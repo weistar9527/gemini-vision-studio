@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Studio & Upscaler",
+  "description": "A comprehensive AI suite featuring Gemini 3 Pro for advanced chat, high-fidelity image generation (up to 4K), and an image upscaling utility.",
+  "requestFramePermissions": []
+}
